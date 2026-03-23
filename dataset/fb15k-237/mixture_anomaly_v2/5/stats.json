@@ -1,0 +1,13 @@
+{
+  "num_original_triples": 272115,
+  "num_anomalies": 14320,
+  "anomaly_ratio": 0.05,
+  "type_distribution": {
+    "similar_bert": 2148,
+    "logic_violation": 3580,
+    "community_violation": 3580,
+    "random": 2864,
+    "adversarial": 2148
+  },
+  "version": "v2"
+}

@@ -1,0 +1,19 @@
+{
+  "total_original_triples": 93003,
+  "total_anomalies": 4894,
+  "anomaly_ratio": 0.05,
+  "type_distribution": {
+    "adversarial": 978,
+    "random": 978,
+    "similar_bert": 978,
+    "role_violation": 978,
+    "community_anomaly": 978
+  },
+  "type_percentages": {
+    "adversarial": 19.98365345320801,
+    "random": 19.98365345320801,
+    "similar_bert": 19.98365345320801,
+    "role_violation": 19.98365345320801,
+    "community_anomaly": 19.98365345320801
+  }
+}

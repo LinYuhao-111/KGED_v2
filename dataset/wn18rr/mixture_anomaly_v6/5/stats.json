@@ -1,0 +1,14 @@
+{
+  "version": "v6",
+  "num_original_triples": 86835,
+  "num_anomalies": 4570,
+  "anomaly_ratio": 0.05,
+  "type_distribution": {
+    "community_violation": 1142,
+    "similar_bert": 685,
+    "random": 914,
+    "logic_violation": 1142,
+    "adversarial": 687
+  },
+  "description": "V6 噪声: 随机替换(20%) + BERT相似替换(15%) + TransE对抗替换(15%) + 逻辑违反[4a反对称反向+4b环路注入](25%) + 语义社区违反[5a零概率转移+5b语义最远替换](25%)"
+}

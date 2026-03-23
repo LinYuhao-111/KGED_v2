@@ -1,0 +1,14 @@
+{
+  "version": "v5",
+  "num_original_triples": 86835,
+  "num_anomalies": 4568,
+  "anomaly_ratio": 0.05,
+  "type_distribution": {
+    "logic_violation": 1142,
+    "community_violation": 1142,
+    "adversarial": 685,
+    "random": 914,
+    "similar_bert": 685
+  },
+  "description": "V5 噪声: 随机替换(20%) + BERT相似替换(15%) + TransE对抗替换(15%) + 逻辑违反[4a反对称反向+4b环路注入](25%) + 语义社区违反[5a零概率转移+5b语义最远替换](25%)"
+}
